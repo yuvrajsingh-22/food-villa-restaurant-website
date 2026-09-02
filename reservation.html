@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Try the Food Villa demonstration reservation form for the CIS 145 restaurant website project."
+    >
+
+    <title>Reservations | Food Villa</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">Food Villa</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li>
+                    <a href="reservation.html" class="active">
+                        Reservations
+                    </a>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Reservation Hero -->
+        <section class="form-page">
+            <img
+                src="Reservation.jpg"
+                alt="Restaurant table prepared for guests"
+                class="form-page-image"
+            >
+
+            <div class="form-page-overlay"></div>
+
+
+            <div class="form-container">
+
+                <div class="form-intro">
+                    <p class="section-label">Plan Your Visit</p>
+
+                    <h1>Make a Reservation</h1>
+
+                    <p>
+                        Complete the form below to try the Food Villa
+                        demonstration reservation experience.
+                    </p>
+                </div>
+
+
+                <form
+                    id="reservation-form"
+                    class="restaurant-form"
+                    novalidate
+                >
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="reservation-first-name">
+                                First Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="reservation-first-name"
+                                name="firstName"
+                                autocomplete="given-name"
+                                required
+                            >
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="reservation-last-name">
+                                Last Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="reservation-last-name"
+                                name="lastName"
+                                autocomplete="family-name"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="reservation-email">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                id="reservation-email"
+                                name="email"
+                                autocomplete="email"
+                                required
+                            >
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="reservation-phone">
+                                Phone Number
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="reservation-phone"
+                                name="phone"
+                                autocomplete="tel"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="reservation-date">
+                                Reservation Date
+                            </label>
+
+                            <input
+                                type="date"
+                                id="reservation-date"
+                                name="date"
+                                required
+                            >
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="reservation-time">
+                                Reservation Time
+                            </label>
+
+                            <input
+                                type="time"
+                                id="reservation-time"
+                                name="time"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="reservation-guests">
+                            Number of Guests
+                        </label>
+
+                        <input
+                            type="number"
+                            id="reservation-guests"
+                            name="guests"
+                            min="1"
+                            max="20"
+                            value="2"
+                            required
+                        >
+                    </div>
+
+
+                    <button type="submit" class="button form-button">
+                        Reserve Table
+                    </button>
+
+
+                    <p
+                        id="reservation-status"
+                        class="form-status"
+                        aria-live="polite"
+                    ></p>
+
+                </form>
+
+
+                <p class="form-disclaimer">
+                    This is a student portfolio demonstration.
+                    No reservation information is actually submitted,
+                    stored, or sent to a restaurant.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- Information -->
+        <section class="reservation-info">
+
+            <div class="section-heading">
+                <p class="section-label">Before You Book</p>
+                <h2>Reservation Information</h2>
+            </div>
+
+
+            <div class="info-grid">
+
+                <article class="info-card">
+                    <h3>Select a Date</h3>
+
+                    <p>
+                        Choose your preferred reservation date.
+                        The demonstration form will prevent past
+                        dates from being selected.
+                    </p>
+                </article>
+
+
+                <article class="info-card">
+                    <h3>Choose a Time</h3>
+
+                    <p>
+                        Select the time you would prefer to visit
+                        Food Villa.
+                    </p>
+                </article>
+
+
+                <article class="info-card">
+                    <h3>Enter Your Details</h3>
+
+                    <p>
+                        Complete the required contact information
+                        so the form can demonstrate basic client-side
+                        validation.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <section class="project-note">
+            <h2>Demonstration Only</h2>
+
+            <p>
+                This reservation system demonstrates HTML forms,
+                input validation, and JavaScript interaction.
+                It does not connect to a database or booking system.
+            </p>
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>Food Villa</h3>
+
+                <p>
+                    A student web development project celebrating
+                    Indian cuisine and hospitality.
+                </p>
+            </div>
+
+
+            <div>
+                <h3>Quick Links</h3>
+
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li>
+                        <a href="reservation.html">Reservations</a>
+                    </li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+
+            <div>
+                <h3>Project Information</h3>
+
+                <p>Abbotsford, British Columbia</p>
+                <p>CIS 145 Student Project</p>
+                <p>University of the Fraser Valley</p>
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+            <p>
+                © 2026 Food Villa. Student project created for
+                educational and portfolio purposes.
+            </p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
