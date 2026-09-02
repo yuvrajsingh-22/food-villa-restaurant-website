@@ -102,7 +102,7 @@ No installation is required.
 
 ## Live Website
 
-A GitHub Pages version of the website will be added here after deployment.
+[View the live Food Villa website](https://yuvrajsingh-22.github.io/food-villa-restaurant-website/)
 
 ## Author
 
