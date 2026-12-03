@@ -1,8 +1,8 @@
 # Food Villa Restaurant Website
 
-Food Villa is a responsive multi-page restaurant website created as part of my **CIS 145 coursework at the University of the Fraser Valley (UFV)**.
+I designed and developed Food Villa, a responsive multi-page restaurant website, as part of my **CIS 145 coursework at the University of the Fraser Valley (UFV)**.
 
-The project was originally developed to practice foundational web development concepts and was later refined for my personal portfolio. It demonstrates the use of HTML, CSS, and JavaScript to create a structured, responsive, and interactive restaurant website.
+I originally developed this project to strengthen my understanding of foundational web development concepts and later refined it for my personal portfolio. Through this project, I applied my knowledge of HTML, CSS, and JavaScript to create a structured, responsive, and interactive restaurant website.
 
 ## Features
 
@@ -27,7 +27,7 @@ The project was originally developed to practice foundational web development co
 
 ## Pages
 
-The website includes:
+I developed five interconnected pages to create a complete restaurant website:
 
 - Home
 - About Us
@@ -37,22 +37,26 @@ The website includes:
 
 ## JavaScript Functionality
 
-JavaScript is used to provide client-side form validation for the reservation and contact forms.
+I implemented client-side form validation using JavaScript to improve input accuracy, enhance the user experience, and provide meaningful feedback.
 
-The reservation form validates:
+### Reservation Form
+
+I implemented validation for:
 
 - Required fields
 - Email address format
 - Reservation dates
 - Number of guests
 
-The contact form validates:
+### Contact Form
+
+I implemented validation for:
 
 - Required fields
 - Email address format
 - Message length
 
-The forms are demonstrations only and do not send or store user information.
+I designed both forms for demonstration purposes only. They do not send or store user information.
 
 ## Project Structure
 
@@ -73,28 +77,40 @@ food-villa-restaurant-website/
 
 ## What I Learned
 
-Through this project, I practiced and developed skills in:
+Through this project, I developed and strengthened my skills in:
 
-- Structuring web pages with HTML
-- Styling responsive layouts with CSS
-- Creating reusable page designs
+- Structuring web pages using HTML
+- Styling responsive layouts using CSS
+- Creating reusable and consistent page designs
 - Building navigation between multiple pages
-- Working with images and website assets
-- Creating HTML forms
-- Using JavaScript event listeners
+- Managing images and website assets
+- Creating interactive HTML forms
+- Implementing JavaScript event listeners
 - Validating user input
 - Manipulating webpage content using JavaScript
 - Designing websites for different screen sizes
+- Improving website accessibility and usability
 
 ## Project Background
 
-This project began as a **CIS 145 student project at the University of the Fraser Valley**.
+I originally developed Food Villa as a **CIS 145 student project at the University of the Fraser Valley**.
 
-I later refined the original version for portfolio purposes by improving the HTML structure, responsive design, accessibility, form validation, navigation, and overall presentation while keeping the original Food Villa concept.
+After completing the original project, I refined it for my personal portfolio while preserving the original Food Villa concept.
+
+During the refinement process, I focused on:
+
+- Improving the HTML structure
+- Enhancing responsive design across different devices
+- Improving website accessibility
+- Strengthening JavaScript form validation
+- Improving navigation and layout consistency
+- Enhancing the overall visual presentation and user experience
+
+This project reflects my practical understanding of front-end web development and my ability to apply classroom concepts to a functional website.
 
 ## Running the Project
 
-No installation is required.
+No additional software installation is necessary.
 
 1. Download or clone the repository.
 2. Open `index.html` in a web browser.
